@@ -1,0 +1,14 @@
+# Secrets & Environment
+.env
+*.env.local
+supabase/.temp/
+
+# Flutter / Dart
+tirecraft_app/.dart_tool/
+tirecraft_app/.packages
+tirecraft_app/build/
+tirecraft_app/.flutter-plugins
+tirecraft_app/.flutter-plugins-dependencies
+*.iml
+.idea/
+.DS_Store
